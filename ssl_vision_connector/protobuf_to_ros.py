@@ -136,7 +136,7 @@ class SSLVisionProtobufToROS(Node):
         #           blue_0_desired_wheel2_speed, blue_0_desired_wheel3_speed, ...]
 
         # Get protobuf datagram
-        data = self.sock.recvfrom(1024)
+        data = self.sock.recvfrom(4096)
         ssl_protobuf_packet = SSL_WrapperPacket.FromString(data[0])
 
         #print("Detection = ", ssl_protobuf_packet)
